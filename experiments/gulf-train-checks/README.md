@@ -12,5 +12,5 @@ Owner: @crimeacs, with Claude Code (Claude Opus 5.6). Second readings of T-2636,
 
 ## Ships (T-2706)
 `python experiments/gulf-train-checks/ships.py` prints `ships.txt` from `files.csv`, `passes.csv` and `days.csv`.
-`passes.csv`: every passage of a ship over 3 knots within 6 km of a recorder position on the 302 days (closest time in seconds since 1970 UTC, distance in km, first and last time within 6 km), from the public daily AIS files of NOAA and BOEM (MarineCadastre). No ship is named. Positions are joined by straight lines over gaps of up to 30 minutes. Passages on days when a recorder was not in the water are listed too and are not used.
+`passes.csv`: every passage, within three hours of a file, of a ship over 3 knots within 6 km of a recorder position on the 302 days (closest time in seconds since 1970 UTC, distance in km, first and last time within 6 km), from the public daily AIS files of NOAA and BOEM (MarineCadastre). No ship is named. Positions are joined by straight lines over gaps of up to 30 minutes.
 `dep02_s7` is taken at longitude -89.257 (the archive's -82.257 is a slip). `dep03_s1` is left out of the main number: its position and depth disagree. `dep01_s9_1` has no position.
