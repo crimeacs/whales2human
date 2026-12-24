@@ -1,0 +1,5 @@
+files with a train 872 weeks 81 pace middle 0.528
+1. gap by day against evening -3.3% (-6.2 to -0.0); units 372 {('s1', 'day'): 41, ('s1', 'eve'): 26, ('s3', 'day'): 67, ('s3', 'eve'): 45, ('s6', 'day'): 50, ('s6', 'eve'): 54, ('s7', 'day'): 8, ('s7', 'eve'): 7, ('s9', 'day'): 47, ('s9', 'eve'): 27}
+   VERDICT contradicts
+2. likeness A hours apart +0.15 (+0.04 to +0.26), 232 pairs; B days apart +0.04, 1132 pairs; A minus B +0.11 (-0.002 to +0.230)
+   VERDICT undecided
