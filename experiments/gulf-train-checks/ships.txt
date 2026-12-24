@@ -1,0 +1,4 @@
+ship under 2 km, without dep03_s1: files 2980, quiet 1931, after a ship 103, with a match 68 | share 0.141 v 0.128, loss -10% (-85 to +40) -> undecided
+ship under 2 km, all recorders: files 2980, quiet 1931, after a ship 105, with a match 70 | share 0.139 v 0.127, loss -9% (-85 to +40) -> undecided
+ship under 6 km, without dep03_s1: files 2980, quiet 1931, after a ship 434, with a match 231 | share 0.099 v 0.112, loss +12% (-22 to +43) -> undecided
+ship under 6 km, all recorders: files 2980, quiet 1931, after a ship 443, with a match 240 | share 0.101 v 0.112, loss +9% (-27 to +41) -> undecided
